@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tashqi API</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        input, button {
+            padding: 12px;
+            margin: 5px;
+        }
+
+        button {
+            background: green;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        #natija {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Davlatlar haqida ma'lumot</h2>
+
+    <input type="text" id="davlat"
+           placeholder="Davlat nomini kiriting">
+
+    <button id="qidirBtn" onclick="qidir()">
+        Qidirish
+    </button>
+
+    <p id="holat"></p>
+    <div id="natija"></div>
+</div>
+
+<script src="js/tashqi-api.js"></script>
+
+</body>
+</html>

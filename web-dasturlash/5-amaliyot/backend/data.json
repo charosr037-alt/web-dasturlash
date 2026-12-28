@@ -1,0 +1,33 @@
+
+[
+    {
+        "id": 1,
+        "nomi": "Osh",
+        "narx": 35000,
+        "kategoriya": "Milliy taom"
+    },
+    {
+        "id": 2,
+        "nomi": "Manti",
+        "narx": 30000,
+        "kategoriya": "Milliy taom"
+    },
+    {
+        "id": 3,
+        "nomi": "Lagmon",
+        "narx": 32000,
+        "kategoriya": "Milliy taom"
+    },
+    {
+        "id": 4,
+        "nomi": "Somsa",
+        "narx": 12000,
+        "kategoriya": "Pishiriq"
+    },
+    {
+        "id": 5,
+        "nomi": "Shashlik",
+        "narx": 25000,
+        "kategoriya": "Kabob"
+    }
+]
